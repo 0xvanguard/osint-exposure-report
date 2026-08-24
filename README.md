@@ -3,6 +3,8 @@
 > **Automated reconnaissance tool that generates professional PDF exposure reports for companies, startups, and SMEs.**
 
 ![Python](https://img.shields.io/badge/Python-3.9%2B-blue?style=flat-square&logo=python)
+![CI](https://img.shields.io/github/actions/workflow/status/0xvanguard/osint-exposure-report/ci.yml?branch=main&style=flat-square&label=CI)
+![Tests](https://img.shields.io/badge/tests-37%20passed-brightgreen?style=flat-square)
 ![License](https://img.shields.io/badge/License-MIT-green?style=flat-square)
 ![Platform](https://img.shields.io/badge/Platform-Linux%20%7C%20Windows-lightgrey?style=flat-square)
 ![Free APIs](https://img.shields.io/badge/APIs-100%25%20Free-orange?style=flat-square)
@@ -122,6 +124,23 @@ reports/
 10. **Reputación IP** — AbuseIPDB confidence scores
 11. **Recomendaciones** — prioritized remediation steps per finding
 12. **Tiempo Estimado de Compromiso** — attacker effort estimate
+
+---
+
+## 🧪 Testing
+
+```bash
+# Install dev dependencies
+pip install -r requirements-dev.txt
+
+# Run all tests
+python -m pytest tests/ -v
+
+# Run with coverage
+python -m pytest tests/ -v --cov=modules --cov=reporter --cov=utils --cov-report=term-missing
+```
+
+**37 tests** covering all modules with mocked external API calls — no network access required.
 
 ---
 
